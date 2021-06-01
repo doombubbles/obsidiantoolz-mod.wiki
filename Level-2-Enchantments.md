@@ -8,6 +8,8 @@ Works on all types of arrows (e.g. tipped, spectral, etc.)
 Xp points still contribute to the player's xp bar when absorbed by a mending item.
 ## Channeling II
 Works in the absence of a thunderstorm.
+## Multishot II
+Crossbow shoots 5 arrows
 
 # ObsidianToolz enchantments
 
