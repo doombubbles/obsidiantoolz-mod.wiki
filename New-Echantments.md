@@ -15,7 +15,7 @@ Levels: 1
 
 Exclusive With: Silk Touch
 
-Effect: Mined items are immediately smelted
+Effect: Mined items are immediately smelted. NOTE: When used with Fortune, this WILL allow Netherite Scrap to drop more
 
 ## Timber
 Items: Axes
