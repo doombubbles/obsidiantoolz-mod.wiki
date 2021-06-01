@@ -1,4 +1,5 @@
 # List of all ObsidiantoolzMod Enchantments
+* = Treasure Enchant
 
 ## Magnetic
 Items: Mining Items
@@ -29,7 +30,7 @@ Levels: 1
 
 Effect: Entire veins of ore are mined with the mining of a single block (consumes durability appropriately)
 
-## Wither Aspect
+## Wither Aspect *
 Items: Weapons
 
 Levels: 2
@@ -71,7 +72,7 @@ Levels: 1
 
 Effect: Arrows travel in a straight line indefinitely
 
-## Inflation
+## Inflation *
 Items: Mining Items
 
 Levels: 3
@@ -91,3 +92,17 @@ Items: Armor
 Levels: 3
 
 Effect: Applies additional armor points to standard armor pieces. Allows for maximum armor points to be maintained whilst wearing an elytra in place of a chestplate.
+
+## Magma Walker
+Items: Feet
+
+Levels: 2
+
+Effect: Frost Walker but for lava
+
+## Boosted
+Items: Elytra, Rocket Boots
+
+Levels: 3
+
+Effect: On an Elytra, makes Rockets last for longer.
