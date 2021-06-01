@@ -13,3 +13,5 @@
 * [Beacon Changes](https://github.com/doombubbles/obsidiantoolz-mod/wiki/Beacon-Changes)
 
 * [Other Data Pack Features](https://github.com/doombubbles/obsidiantoolz-mod/wiki/Other-Data-Pack-Features)
+
+* [Carpet Mod](https://github.com/doombubbles/obsidiantoolz-mod/wiki/Carpet-Mod)
