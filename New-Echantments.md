@@ -13,6 +13,8 @@ Items: Mining Items
 
 Levels: 1
 
+Exclusive With: Silk Touch
+
 Effect: Mined items are immediately smelted
 
 ## Timber
@@ -35,12 +37,16 @@ Items: Weapons
 
 Levels: 2
 
+Exclusive With: Fire Aspect
+
 Effect: Inflicts wither effect upon dealing damage
 
 ## Photosynthesis
 Items: Helmet
 
 Levels: 3
+
+Exclusive With: Respiration
 
 Effect: Exposure to sunlight slowly restores player hunger points
 
@@ -49,12 +55,16 @@ Items: Mining Items
 
 Levels: 3
 
+Exclusive With: Fortune
+
 Effect: Receive additional xp from mining the appropriate ores
 
 ## Grinding
 Items: Weapons
 
 Levels: 3
+
+Exclusive With: Looting
 
 Effect: Receive additional xp from killing mobs
 
@@ -98,6 +108,8 @@ Items: Feet
 
 Levels: 2
 
+Exclusive With: Frost Walker
+
 Effect: Frost Walker but for lava
 
 ## Boosted
@@ -105,4 +117,4 @@ Items: Elytra, Rocket Boots
 
 Levels: 3
 
-Effect: On an Elytra, makes Rockets last for longer.
+Effect: On an Elytra, makes Rockets last for longer. On Rocket Boots, allows for longer flight.
