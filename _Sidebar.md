@@ -10,4 +10,4 @@
 
 * [New Items](https://github.com/doombubbles/obsidiantoolz-mod/wiki/New-Items)
 
-* [Other Data Pack Features](https://github.com/doombubbles/obsidiantoolz-mod/wiki/Other-Data-Pack-Features)
+* [Other Features](https://github.com/doombubbles/obsidiantoolz-mod/wiki/Other-Features)
