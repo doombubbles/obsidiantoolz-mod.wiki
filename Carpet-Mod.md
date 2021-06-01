@@ -22,7 +22,6 @@ We have the following settings active:
 * blazeMeal (Extras)
 
 ### Renewability:
-* huskSpawningInTemples
 * piglinsRespawningInBastions
 * renewableCoral
 * renewableSponges
@@ -33,4 +32,6 @@ We have the following settings active:
 * desertShrubs
 * silverFishDropGravel
 * chickenShearing (Extras)
+* straySpawningInIgloos
+* huskSpawningInTemples
 
