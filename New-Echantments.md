@@ -6,7 +6,7 @@ Items: Mining Items
 
 Levels: 1
 
-Effect: Mined items go directly 
+Effect: Mined items go directly into the player's inventory
 
 ## Smelt Touch
 Items: Mining Items
