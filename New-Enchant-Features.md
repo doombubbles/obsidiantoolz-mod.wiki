@@ -5,4 +5,4 @@ The Crossbow can now be given the Power and Infinity enchants, making it a prope
 ## Bow Enchants
 The bow can now be given the Piercing enchant.
 ## Bucket Enchants
-Water, Lava, and Empty Buckets can now be given the Infinity enchantment, **only at a Netherite Anvil for 30 Levels**. The buckets then work like they do on creative mode. (Yes, this does allow for infinite furnaces).
+Water, Lava, and Empty Buckets can now be given the Infinity enchantment, **only at a Netherite Anvil for 30 Levels**. The buckets then work like they do on creative mode. (Yes, this does also allow for Infinite furnaces).
