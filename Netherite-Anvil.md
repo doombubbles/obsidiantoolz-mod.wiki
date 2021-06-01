@@ -1,0 +1,1 @@
+The core part of the enchantment-based progression of the mod.
