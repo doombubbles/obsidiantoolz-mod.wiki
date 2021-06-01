@@ -23,7 +23,7 @@ Items: Axes
 Levels: 1
 
 Effect: Entire trees are broken with the mining of a single log (consumes durability appropriately).
-**WARNING: This will also grief player-built log houses, and you will be held responsible for such damages**
+**WARNING: This will also grief player-built log houses, and you will be held responsible for such damages. To avoid this, we recommend using Wood blocks instead of Log blocks whenever possible.**
 
 ## Veinminer
 Items: Mining Items
