@@ -1,3 +1,5 @@
+[Overview](https://github.com/doombubbles/obsidiantoolz-mod/wiki)
+
 [New Items](https://github.com/doombubbles/obsidiantoolz-mod/wiki/New-Items)
 
 [New Enchantments](https://github.com/doombubbles/obsidiantoolz-mod/wiki/New-Echantments)
