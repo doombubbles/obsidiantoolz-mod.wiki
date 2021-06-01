@@ -21,5 +21,6 @@ In addition to instantly smelting mined items, the xp from the smelt is now also
 Now works on heterogeneous ore veins.
 ## Timber II
 Now works on heterogeneous log types.
+(Goddamnit James this enchant is literally only useful for griefing why would you do this)
 ## Space II
 Causes arrows to fly faster.
