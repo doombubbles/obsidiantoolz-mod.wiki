@@ -24,8 +24,6 @@ Crying Obsidian can be made into Obsidian.
 
 Arrows can be turned back into just Sticks.
 
-Sticky Pistons can be made using Honey Bottles rather than Slime Balls.
-
 ## Shulker Shells
 
 Shulkers drop exactly 2 Shulker Shells each.
@@ -37,6 +35,8 @@ Rotten Flesh can be smelted into Leather.
 ## Misc Other Recipes
 
 Bottles o' Enchanting can be made by surrounding a Glass bottle with 8 Glowstone Dust.
+
+Sticky Pistons can be made using Honey Bottles rather than Slime Balls.
 
 
 
