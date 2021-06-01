@@ -8,85 +8,86 @@ Levels: 1
 Effect: Mined items go directly 
 
 ## Smelt Touch
-Items:
+Items: Mining Items
 
-Levels: 
+Levels: 1
 
-Effect:
+Effect: Mined items are immediately smelted
 
 ## Timber
-Items:
+Items: Axes
 
-Levels: 
+Levels: 1
 
-Effect:
+Effect: Entire trees are broken with the mining of a single log (consumes durability appropriately).
+**WARNING: This will also grief player-built log houses, and you will be held responsible for such damages**
 
 ## Veinminer
-Items:
+Items: Mining Items
 
-Levels: 
+Levels: 1
 
-Effect:
+Effect: Entire veins of ore are mined with the mining of a single block (consumes durability appropriately)
 
 ## Wither Aspect
-Items:
+Items: Weapons
 
-Levels: 
+Levels: 2
 
-Effect:
+Effect: Inflicts wither effect upon dealing damage
 
 ## Photosynthesis
-Items:
+Items: Helmet
 
-Levels: 
+Levels: 3
 
-Effect:
+Effect: Exposure to sunlight slowly restores player hunger points
 
 ## Expertise
-Items:
+Items: Mining Items
 
-Levels: 
+Levels: 3
 
-Effect:
+Effect: Receive additional xp from mining the appropriate ores
 
 ## Grinding
-Items:
+Items: Weapons
 
-Levels: 
+Levels: 3
 
-Effect:
+Effect: Receive additional xp from killing mobs
 
 ## Soulbound
-Items:
+Items: Any
 
-Levels: 
+Levels: 3
 
-Effect:
+Effect: Keep inventory is applied to the enchanted item. Each time the player dies and benefits from this effect, one charge of soulbound is removed from the enchanted item.
 
 ## Space
-Items:
+Items: Ranged Weapons
 
-Levels: 
+Levels: 1
 
-Effect:
+Effect: Arrows travel in a straight line indefinitely
 
 ## Inflation
-Items:
+Items: Mining Items
 
-Levels: 
+Levels: 3
 
-Effect:
+Effect: A much more powerful version of the Fortune enchantment that only works on emerald ore
 
 ## Mugging
-Items:
+Items: Weapons
 
-Levels: 
+Levels: 1
 
-Effect:
+Effect: Loot from slain mobs is placed directly into the player's inventory
 
 ## Overprotection
-Items:
+Items: Armor
 
-Levels: 
+Levels: 3
 
-Effect:
+Effect: Applies additional armor points to standard armor pieces. Allows for maximum armor points to be maintained whilst wearing an elytra in place of a chestplate.
