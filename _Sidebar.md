@@ -10,4 +10,6 @@
 
 * [New Items](https://github.com/doombubbles/obsidiantoolz-mod/wiki/New-Items)
 
+* [Beacon Changes](https://github.com/doombubbles/obsidiantoolz-mod/wiki/Beacon-Changes)
+
 * [Other Features](https://github.com/doombubbles/obsidiantoolz-mod/wiki/Other-Features)
