@@ -1,5 +1,38 @@
 The other server side mods that Pylons and Pyramids uses are the [Carpet Mod](https://github.com/gnembon/fabric-carpet/wiki/Current-Available-Settings) and [Carpet Extras](https://github.com/gnembon/carpet-extra)
 
+We have the following settings active:
+Technical:
+* movableBlockEntities
+* chainStone
+* renewableBlackstone
+* flippinCactus
+* rotatorBlock
+* autoCraftingDropper (Extras)
+* dispenserPlacesBlocks (Extras)
+* dispensersMilkCows (Extras)
+* dispensersToggleThings (Extras)
+
+Noice:
+* combineXPOrbs
+* ctrlQCraftingFix
+* persistentParrots
+* stackableShulkerBoxes
+* betterBonemeal (Extras)
+* blazeMeal (Extras)
+
+Renewability:
+* huskSpawningInTemples
+* piglinsRespawningInBastions
+* renewableCoral
+* renewableSponges
+* shulkerSpawningInEndCities
+* renewableWitherSkeletons (Extras)
+
+Why Not:
+* desertShrubs
+* silverFishDropGravel
+* chickenShearing (Extras)
+
 We also play with some other data packs these days
 
 ## Craft Chain Armor
