@@ -12,4 +12,4 @@
 
 * [Beacon Changes](https://github.com/doombubbles/obsidiantoolz-mod/wiki/Beacon-Changes)
 
-* [Other Features](https://github.com/doombubbles/obsidiantoolz-mod/wiki/Other-Features)
+* [Other Data Pack Features](https://github.com/doombubbles/obsidiantoolz-mod/wiki/Other-Data-Pack-Features)
