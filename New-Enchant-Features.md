@@ -1,8 +1,8 @@
 ## Elytra Enchants
-The elytra can now be enchanted with infinity, causing it to no longer consume rockets. As with a bow, this prevents mending from being applied to the elytra.
+The Elytra can now be enchanted with Infinity, causing it to no longer consume rockets. As with a Bow, this prevents Bending from being used on the Elytra.
 ## Crossbow Enchants
-The crossbow can now be given the power and infinity enchants, making it a proper competitor to the standard bow.
+The Crossbow can now be given the Power and Infinity enchants, making it a proper competitor to the standard bow.
 ## Bow Enchants
-The bow can now be given the piercing enchant.
+The bow can now be given the Piercing enchant.
 ## Bucket Enchants
-Buckets of water and lava can now be given the infinity enchant, **only at a netherite anvil**. (Yes, this does allow for infinite furnaces).
+Water, Lava, and Empty Buckets can now be given the Infinity enchantment, **only at a Netherite Anvil for 30 Levels**. The buckets then work like they do on creative mode. (Yes, this does allow for infinite furnaces).
