@@ -6,7 +6,6 @@ Most of these you wouldn't have to think about at all, but if you'd like to know
 * movableBlockEntities
 * chainStone
 * renewableBlackstone
-* flippinCactus
 * rotatorBlock
 * autoCraftingDropper (Extras)
 * dispenserPlacesBlocks (Extras)
